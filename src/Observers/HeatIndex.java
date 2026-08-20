@@ -8,7 +8,7 @@ public class HeatIndex implements Observer, DisplayElement {
 
     public HeatIndex(WeatherData weatherData) {
         this.weatherData = weatherData;
-        weatherData.registrerObserver(this);
+        weatherData.registerObserver(this);
     }
     
     @Override

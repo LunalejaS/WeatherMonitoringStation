@@ -28,7 +28,7 @@ public class SimpleForecast implements Observer, DisplayElement {
         currentHumidity = humidity;
         lastHumidity = humidity;
 
-        weatherData.registrerObserver(this);
+        weatherData.registerObserver(this);
     }
     
     @Override

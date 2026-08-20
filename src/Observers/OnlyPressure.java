@@ -8,7 +8,7 @@ public class OnlyPressure implements Observer, DisplayElement {
 
     public OnlyPressure(WeatherData weatherData) {
         this.weatherData = weatherData;
-        weatherData.registrerObserver(this);
+        weatherData.registerObserver(this);
     }
 
     @Override

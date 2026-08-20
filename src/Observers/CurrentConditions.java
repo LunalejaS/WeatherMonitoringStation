@@ -3,15 +3,15 @@ import Subjects.WeatherData;
 
 public class CurrentConditions implements Observer, DisplayElement {
 
-    private Float temperature;
-    private Float humidity;
-    private Float pressure;
+    private float temperature;
+    private float humidity;
+    private float pressure;
 
     private WeatherData weatherData;
 
     public CurrentConditions(WeatherData weatherData) {
         this.weatherData = weatherData;
-        weatherData.registrerObserver(this);
+        weatherData.registerObserver(this);
     }
 
     @Override
