@@ -18,12 +18,12 @@ public class Main {
         HeatIndex heatIndex = new HeatIndex(weatherData);
 
         System.out.println("First measurements: ");
-        weatherData.setMeasurements(30, 65, 1013);
+        weatherData.setMeasurements(85, 65, 1013);
 
         System.out.println("Second measurements: ");
-        weatherData.setMeasurements(32, 70, 1012);
+        weatherData.setMeasurements(90, 55, 1012);
 
         System.out.println("Third measurements: ");
-        weatherData.setMeasurements(28, 90, 1011);
+        weatherData.setMeasurements(78, 80, 1011);
     }
 }

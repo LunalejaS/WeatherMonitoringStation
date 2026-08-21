@@ -14,7 +14,7 @@ The main goal is to allow multiple displays to receive real-time updates wheneve
 - **Note:** The subscription behavior is represented through the `Subject` and `Observer` interfaces, and new displays can be added at any time without modifying `WeatherData`.
  
 ## UML Diagram
-
+![alt text](<weathermonitoringstation Class diagram.png>)
  
 ## Project Structure
  

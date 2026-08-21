@@ -3,7 +3,7 @@ import Subjects.WeatherData;
 
 public class WeatherStatistics implements Observer, DisplayElement {
 
-    private float maxTemperature = -Float.MIN_VALUE;
+    private float maxTemperature = -Float.MAX_VALUE;
     private float minTemperature = Float.MAX_VALUE;
     private float sumTemperature = 0.0f;
     private int numReadings = 0;

@@ -18,15 +18,15 @@ public class WeatherData implements Subject {
     }
     
     // Getters
-    public Float getTemperature(){
+    public float getTemperature(){
         return temperature;
     }
     
-    public Float getHumidity(){
+    public float getHumidity(){
         return humidity;
     }
     
-    public Float getPressure(){
+    public float getPressure(){
         return pressure;
     }
 
